@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- tag for mobile layouts to render with the correct size -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans - Responsive Flexbox</title>
+    <!-- Linked CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Main acts as the page wrapper for centering and padding -->
+    <main class="pricing-page">
+        
+        <!-- Header area for the pricing page -->
+        <header class="pricing-header">
+            <h1>Select Your Plan</h1>
+            <p>Simple and transparent pricing for everyone.</p>
+        </header>
+
+        <!-- Container for the 3 pricing cards using CSS Flexbox -->
+        <div class="pricing-container">
+            
+            <!-- CARD 1: Free Plan -->
+            <section class="pricing-card">
+                <div class="card-header-plan">
+                    <h2>Free Plan</h2>
+                    <!-- Price tag with large font size -->
+                    <p class="price">KES 0<span class="period">/month</span></p>
+                </div>
+                <!-- Clean feature list using ul -->
+                <ul class="features">
+                    <li>1 project</li>
+                    <li>100MB storage</li>
+                    <li>Email support</li>
+                    <li>Community access</li>
+                </ul>
+                <!-- Styled Button -->
+                <button class="btn" type="button">Choose Plan</button>
+            </section>
+
+            <!-- CARD 2: Pro Plan (Visually Highlighted) -->
+            <section class="pricing-card highlighted">
+                <!-- Highlight Badge -->
+                <span class="badge">Most Popular</span>
+                
+                <div class="card-header-plan">
+                    <h2>Pro Plan</h2>
+                    <p class="price">KES 1,500<span class="period">/month</span></p>
+                </div>
+                <ul class="features">
+                    <li>10 projects</li>
+                    <li>5GB storage</li>
+                    <li>Priority support</li>
+                    <li>API access</li>
+                    <li>Custom domain</li>
+                </ul>
+                <!-- Highlighted Accent Button -->
+                <button class="btn btn-primary" type="button">Choose Plan</button>
+            </section>
+
+            <!-- CARD 3: Enterprise Plan -->
+            <section class="pricing-card">
+                <div class="card-header-plan">
+                    <h2>Enterprise Plan</h2>
+                    <p class="price">KES 5,000<span class="period">/month</span></p>
+                </div>
+                <ul class="features">
+                    <li>Unlimited projects</li>
+                    <li>50GB storage</li>
+                    <li>24/7 phone support</li>
+                    <li>API access</li>
+                    <li>Custom domain</li>
+                    <li>Dedicated manager</li>
+                </ul>
+                <button class="btn" type="button">Choose Plan</button>
+            </section>
+
+        </div> <!-- End of Pricing Container -->
+
+    </main>
+
+</body>
+</html>
